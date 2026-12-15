@@ -9,7 +9,7 @@ Both the scripts and their documentation are in progress and are not currently c
 
 # Performed experiments
 
-I already tried both GBDA and HotFlip against [bert-base-uncased finetuned on imdb](https://huggingface.co/textattack/bert-base-uncased-imdb). For HotFlip, I had to write my own code for the word swapping, since TextAttack's version works on the character level. Both attacks worked in the Colab notebook, but they both need parameter tuning. 
+I already tried both GBDA and HotFlip against [bert-base-uncased finetuned on imdb](https://huggingface.co/textattack/bert-base-uncased-imdb). For HotFlip, I had to write my own code for the word swapping, since TextAttack's version works on the character level. Both attacks worked in the Colab notebook and can be run again from the [attack_notebook.ipynb](attack_notebook.ipynb), but they both need parameter tuning. 
 
 ---
 
@@ -34,7 +34,7 @@ attack-thesis
  ┗ requirements.txt
 ```
 
-## Running the code 
+## Running the scripts (the following is work in progress) 
 ### Install dependencies
 ```console
 # on Windows
